@@ -1,5 +1,5 @@
 # Home
-SbtBukkit provides sbt support for building bukkit, spigot and Bungeecord plugins
+SbtBukkit provides sbt support for building Bukkit, Spigot and Bungeecord plugins.
 
 ## Installation
 - Clone/download this repository
