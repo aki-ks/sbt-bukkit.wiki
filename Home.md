@@ -1,4 +1,3 @@
-# Home
 SbtBukkit provides sbt support for building Bukkit, Spigot and Bungeecord plugins.
 
 ## Installation

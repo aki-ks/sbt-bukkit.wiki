@@ -1,5 +1,3 @@
-# Setup
-
 Enable the `BukkitPlugin` for your module.
 ``` sbt
 enablePlugins(BukkitPlugin)
