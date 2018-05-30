@@ -3,7 +3,7 @@ Before you can start a server, you need a bungeecord jar file. You can [download
 
 If you have the server jar file on your computer, you can tell SbtBukkit where it can be found.
 ``` sbt
-bungeecordJar := "/home/user/Downloads/craftbukkit-1.12.2.jar"
+bungeecordJar := "/home/user/Downloads/BungeeCord.jar"
 ```
 
 If you publish your plugin on GitHub you might put these lines in an extra .sbt file and add it to the .gitignore file.
