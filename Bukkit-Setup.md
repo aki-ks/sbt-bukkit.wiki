@@ -97,4 +97,9 @@ pluginDatabase := false
 // If you don't assign one, SbtBukkit will detect it for you.
 pluginMain := "me.aki.bukkit.example.ExamplePlugin"
 
+// Add custom values to your plugin.yml
+pluginManifest += "myKey" -> "HelloWorld"
+pluginManifest += "anotherKey" -> Map(
+  "someSubkey" -> "random"
+)
 ```
