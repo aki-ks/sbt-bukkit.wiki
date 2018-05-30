@@ -8,6 +8,20 @@ Your plugin, its dependencies and a generated plugin.yml file will be packaged i
 
 The default export location is `target/bungee-server/plugins/<plugin-name>.jar`
 
+## Configuring Server-Api
+Your plugin can be compiled against the Bungeecord-Api or the Bungeecord server (an api implementation).
+
+If you want to compile against the bungeecord server implementation, you must tell SbtBukkit where the jar can be found. This is described in the Preparation section of the [Start Bungee Server](https://github.com/aki-ks/sbt-bukkit/wiki/Start-Bungee-Server) Page.
+``` sbt
+// Possible values: BungeeApi or BungeeCord
+serverApi := BungeeApi
+```
+
+The Bungeecord api is fetched from the sonatype repository. All available [api versions](https://oss.sonatype.org/#nexus-search;gav~net.md-5~bungeecord-api~~~) are listed there.
+``` sbt
+serverVersion := "1.12-SNAPSHOT"
+```
+
 ## Library dependencies
 The scala runtime is packaged into your plugin by default unless you assign `autoScalaLibrary := false`.
 
