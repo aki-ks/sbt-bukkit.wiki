@@ -10,4 +10,4 @@ SbtBukkit provides sbt support for building Bukkit, Spigot and Bungeecord plugin
 ## Installation
 - Clone/download this repository
 - Run `sbt publish-local` in this directory. That publishes this plugin into your local ivy repository.
-- Add `addSbtPlugin("me.aki.sbt-bukkit" % "sbt-bukkit" % "latest.any")` to `project/plugins.sbt`
+- Add `addSbtPlugin("me.aki.sbt" % "sbt-bukkit" % "latest.any")` to `project/plugins.sbt`
