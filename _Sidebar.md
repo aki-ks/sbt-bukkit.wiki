@@ -2,7 +2,7 @@
 - [Multiproject builds](https://github.com/aki-ks/sbt-bukkit/wiki/Multiproject-builds)
 - **Bukkit**
   - [Setup](https://github.com/aki-ks/sbt-bukkit/wiki/Bukkit-Setup)
-  - [Start Server](https://github.com/aki-ks/sbt-bukkit/wiki/Start-Bukkit-Plugin)
+  - [Start Server](https://github.com/aki-ks/sbt-bukkit/wiki/Start-Bukkit-Server)
 - **Bungee**
   - [Setup](https://github.com/aki-ks/sbt-bukkit/wiki/Bungee-Setup)
   - [Start Server](https://github.com/aki-ks/sbt-bukkit/wiki/Start-Bungee-Server)
