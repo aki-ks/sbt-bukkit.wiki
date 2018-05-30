@@ -49,7 +49,7 @@ pluginName := "ExamplePlugin"
 pluginVersion := "1.0"
 
 // Describe your plugin.
-// Defaults
+// Defaults to project description
 pluginDescription := "An example plugin configuration"
 
 // Author of the plugin
