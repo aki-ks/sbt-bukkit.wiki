@@ -6,7 +6,21 @@ enablePlugins(BukkitPlugin)
 Enter your sbt shell and execute `Bukkit/packagePlugin`.
 Your plugin, its dependencies and a generated plugin.yml file will be packaged into a ready to use bukkit plugin jar.
 
-The default export location is `target/bukkit-server/plugins/<project-name>.jar`
+The default export location is `target/bukkit-server/plugins/<plugin-name>.jar`
+
+## Configuring Server-Api
+Your plugin can be compiled against the Bukkit or Spigot Api.
+
+If you want to compile against a server implementation (Craftbukkit or Spigot), you must tell SbtBukkit where the jar can be found. This is described in the Preparation section of the [Start Bukkit Page](https://github.com/aki-ks/sbt-bukkit/wiki/Start-Bukkit-Server).
+``` sbt
+// Possible values: BukkitApi, SpigotApi, CraftBukkit, Spigot
+serverApi := BukkitApi
+```
+The Spigot and Bukkit Api is fetched from the spigot repository.
+All available [Spigot](https://hub.spigotmc.org/nexus/#nexus-search;gav~org.spigotmc~spigot-api~~~) and [Bukkit](https://hub.spigotmc.org/nexus/#nexus-search;gav~org.bukkit~bukkit~~~) Api versions are listed there.
+``` sbt
+serverVersion := "1.12.2-R0.1-SNAPSHOT"
+```
 
 ## Library dependencies
 The scala runtime is packaged into your plugin by default unless you assign `autoScalaLibrary := false`.
