@@ -56,64 +56,64 @@ It's content is defined in your sbt build file by following keys:
 ``` sbt
 // Name of your plugin.
 // Defaults to the module name.
-pluginName := "ExamplePlugin"
+Bukkit/pluginName := "ExamplePlugin"
 
 // Version of your plugin.
 // Defaults to the module version
-pluginVersion := "1.0"
+Bukkit/pluginVersion := "1.0"
 
 // Describe your plugin.
 // Defaults to project description
-pluginDescription := "An example plugin configuration"
+Bukkit/pluginDescription := "An example plugin configuration"
 
 // Author of the plugin
-pluginAuthor := "Aki"
+Bukkit/pluginAuthor := "Aki"
 
 // Additional authors of the plugin
-pluginAuthors += "TheExampleGuy"
+Bukkit/pluginAuthors += "TheExampleGuy"
 
 // Commands registered by your plugin
-pluginCommands += { /gm }
+Bukkit/pluginCommands += { /gm }
   .alias(/gmode, /cgm)
   .description("Change your gamemode")
   .usage("/gm [c|creative|s|survival]")
   .permission("example.gamemode" ! "You're not allowed to change your gamemode")
 
 // Permissions the plugin wishes to register
-pluginPermissions += { "example.gamemode" }
+Bukkit/pluginPermissions += { "example.gamemode" }
   .default
   .description("Change your gamemode")
   .children("example.gamemode.others" -> true)
 
 // Your website or the website of the plugin
-pluginWebsite := "https://github.com/aki-ks/sbt-bukkit"
+Bukkit/pluginWebsite := "https://github.com/aki-ks/sbt-bukkit"
 
 // When will the plugin be initialized.
 // Can be set to `OnStartup` or `PostWorld`.
-pluginLoadTime := OnStartup
+Bukkit/pluginLoadTime := OnStartup
 
 // Names of other plugins required to initialize your plugin
-pluginDependencies += "WorldEdit"
+Bukkit/pluginDependencies += "WorldEdit"
 
 // Names of plugins that extend the functionality of your plugin
-pluginSoftDependencies += "Vault"
+Bukkit/pluginSoftDependencies += "Vault"
 
 // Your plugin must be loaded before these plugins
-pluginLoadBefore += "WorldGuard"
+Bukkit/pluginLoadBefore += "WorldGuard"
 
 // Logging prefix of your plugin
-pluginPrefix := "example"
+Bukkit/pluginPrefix := "example"
 
 // Does your plugin use a database
-pluginDatabase := false
+Bukkit/pluginDatabase := false
 
 // Main class of your plugin.
 // If you don't assign one, SbtBukkit will detect it for you.
-pluginMain := "me.aki.bukkit.example.ExamplePlugin"
+Bukkit/pluginMain := "me.aki.bukkit.example.ExamplePlugin"
 
 // Add custom values to your plugin.yml
-pluginManifest += "myKey" -> "HelloWorld"
-pluginManifest += "anotherKey" -> Map(
+Bukkit/pluginManifest += "myKey" -> "HelloWorld"
+Bukkit/pluginManifest += "anotherKey" -> Map(
   "someSubkey" -> "random"
 )
 ```
