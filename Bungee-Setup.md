@@ -56,32 +56,32 @@ It's content is defined in your sbt build file by following keys:
 ``` sbt
 // Name of your plugin.
 // Defaults to the module name.
-pluginName := "ExamplePlugin"
+Bungee / pluginName := "ExamplePlugin"
 
 // Version of your plugin.
 // Defaults to the module version
-pluginVersion := "1.0"
+Bungee / pluginVersion := "1.0"
 
 // Describe your plugin.
 // Defaults to project description
-pluginDescription := "An example plugin configuration"
+Bungee / pluginDescription := "An example plugin configuration"
 
 // Author of the plugin
-pluginAuthor := "Aki"
+Bungee / pluginAuthor := "Aki"
 
 // Names of other plugins required to initialize your plugin
-pluginDependencies += "WorldEdit"
+Bungee / pluginDependencies += "WorldEdit"
 
 // Names of plugins that extend the functionality of your plugin
-pluginSoftDependencies += "Vault"
+Bungee / pluginSoftDependencies += "Vault"
 
 // Main class of your plugin.
 // If you don't assign one, SbtBukkit will detect it for you.
-pluginMain := "me.aki.bukkit.example.ExamplePlugin"
+Bungee / pluginMain := "me.aki.bukkit.example.ExamplePlugin"
 
 // Add custom values to your plugin.yml
-pluginManifest += "myKey" -> "HelloWorld"
-pluginManifest += "anotherKey" -> Map(
+Bungee / pluginManifest += "myKey" -> "HelloWorld"
+Bungee / pluginManifest += "anotherKey" -> Map(
   "someSubkey" -> "random"
 )
 ```
