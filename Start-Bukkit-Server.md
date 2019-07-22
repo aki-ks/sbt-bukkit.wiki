@@ -14,7 +14,7 @@ serverApi := SpigotApi
 spigotJar := "/home/user/Downloads/spigot-1.12.2.jar"
 ```
 
-If you publish your plugin on GitHub you might put these lines in an extra .sbt file and add it to the .gitignore file.
+If you publish your plugin on GitHub you might put these lines in an extra `.sbt` file and add it to the `.gitignore` file.
 
 ## Start Server
 When executing `Bukkit/startServer`, SbtBukkit will package your plugin into the plugins folder of the configured server directory and start that server.
