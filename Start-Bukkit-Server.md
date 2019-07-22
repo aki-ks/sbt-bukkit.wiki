@@ -1,7 +1,7 @@
 ## Preparation
 Before you can start a server, you need a craftbukkit or spigot jar file. SbtBukkit cannot distribute it for legal reasons.
 
-If you don't have a craftbukkit or spigot, you can build it with the [BuildTool](https://www.spigotmc.org/wiki/buildtools/).
+If you don't have a craftbukkit or spigot jar, you can build it with the [BuildTool](https://www.spigotmc.org/wiki/buildtools/).
 The buildtool publishes the jarfiles in your local maven repository. Those should be detected by SbtBukkit.
 
 If you have a server jar file on your computer, you can tell SbtBukkit where it can be found.
